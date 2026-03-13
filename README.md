@@ -1,1 +1,1 @@
-
+This is a repo for a request from Redcross team. They wanted to generate ai description for tables automatically through code and also change the tables (overwrite) without changing the tables description each time.
